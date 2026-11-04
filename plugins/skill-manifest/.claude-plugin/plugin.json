@@ -1,0 +1,32 @@
+{
+  "name": "skill-manifest",
+  "displayName": "Skill Manifest hub",
+  "version": "1.0.0",
+  "description": "Search a curated, reviewed catalog of skills, agents, prompts, workflows, MCP servers and plugins from Claude Code, get the files to install them, and ask for ranked picks and research reports. Sign in once from /mcp.",
+  "author": {
+    "name": "Skill Manifest",
+    "url": "https://github.com/alexmofidi/skill-manifest"
+  },
+  "repository": "https://github.com/alexmofidi/skill-manifest",
+  "privacyPolicyUrl": "https://skillmanifest.co/privacy",
+  "keywords": [
+    "catalog",
+    "skills",
+    "agents",
+    "mcp",
+    "prompts",
+    "workflows",
+    "research"
+  ],
+  "userConfig": {
+    "hub_url": {
+      "type": "string",
+      "title": "Hub address",
+      "description": "The hub's web address without a trailing slash. The default is the public Skill Manifest site; change it only for a private hub. The hub's Connect to Claude Code page shows it.",
+      "default": "https://skillmanifest.co",
+      "required": false
+    }
+  },
+  "license": "MIT",
+  "homepage": "https://skillmanifest.co/connect"
+}

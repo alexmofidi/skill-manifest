@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.skillmanifest/hub",
+  "title": "Skill Manifest hub",
+  "description": "Search a curated, reviewed catalog of agent skills, prompts, workflows, MCP servers and plugins; ranked picks and research reports with a key.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/alexmofidi/skill-manifest",
+    "source": "github",
+    "subfolder": "plugins/skill-manifest"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://skillmanifest.co/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer acw_... member key from the hub's Connect to Claude Code page. Without it only the free tools work.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "co.skillmanifest/draft": "DRAFT, not published (ADR 0035). Schema 2025-12-11 and the domain namespace checked against the MCP Registry docs on 28 Oct 2026. Verify skillmanifest.co with a DNS TXT record (docs/reference/mcp-server.md), then publish with mcp-publisher only after the owner agrees."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "skill-manifest",
+  "owner": { "name": "Skill Manifest", "url": "https://skillmanifest.co" },
+  "description": "The Skill Manifest hub's plugin: the hub MCP server, a skill to use it first, and /hub.",
+  "plugins": [
+    {
+      "name": "skill-manifest",
+      "source": "./plugins/skill-manifest",
+      "description": "Search a curated, reviewed catalog of skills, agents, prompts, workflows and MCP servers from Claude Code; ranked picks and research reports when signed in.",
+      "category": "development"
+    }
+  ]
+}
