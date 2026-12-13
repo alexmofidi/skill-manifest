@@ -2,9 +2,9 @@
 
 A Claude Code plugin that connects the hub's MCP server (ADR 0035). It adds:
 
-- **The `skill-manifest` MCP server** (remote, HTTP, at the hub's `/mcp/signin` address, so Claude Code lists it as needing authentication; sign in once): search, read and compare the hub's curated catalog of skills, agents, prompts, workflows, MCP servers and plugins for free; `install_component` gives the files to install; with a member sign-in, ranked picks (`recommend_for_task`) and research reports (`research_report`, `get_report`).
+- **The `skill-manifest` MCP server** (remote, HTTP, at the hub's `/mcp/signin` address, so Claude Code lists it as needing authentication; sign in once): search, read and compare the hub's curated catalog of skills, agents, prompts, workflows, MCP servers and plugins for free; `install_component` gives the files to install; with a member sign-in, ranked picks (`recommend_for_task`) and research reports (`research_report`, `get_job`), and paid jobs: setup reviews (`review_setup`), custom skills (`build_skill`) and setup designs as change sets (`design_setup`).
 - **Six prompts** (`setup-project`, `find-skills`, `build-skill`, and for content creators `video-from-idea`, `repurpose`, `content-week`): type `/` and look for them with (MCP) after the name. They run on your own model and use only the free tools.
-- **The `use-the-hub` skill**: Claude checks the hub before it invents a skill or workflow or searches the web for add-ons.
+- **The `use-the-hub` skill**: Claude checks the hub before it invents a skill or workflow or searches the web for add-ons, searches without a warm-up call, stops after a good hit, and asks before any paid tool. The server serves the same skill over MCP (`skill://use-the-hub/SKILL.md`) for clients that support MCP skills, so users without the plugin get it too.
 - **The `/hub` command**: `/skill-manifest:hub code review` searches the hub.
 
 ## Install
