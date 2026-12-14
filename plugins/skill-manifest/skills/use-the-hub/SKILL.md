@@ -29,6 +29,7 @@ To check what a project already has (updates, flags, overlaps, context cost, gap
 - When they agree, call again with `max_credits` set to what they agreed and a `request_id`, so a retry is not charged twice. "Just do it" from the user is not consent to a figure they have not seen.
 - Jobs run in the background: read them with `get_job` after a minute or two. `review_setup` may ask you to run one upload command; show it to the user first.
 - `build_skill` and `design_setup` write nothing. Show the user every file, its risk and its sources, and save only what they agree to. For an edit, check that the file's sha256 is still `base_sha` first.
+- A skill from `build_skill` is a draft: tell the user to read and correct it, then try it on one real task in a fresh session before relying on it.
 
 Call `whoami` only when the user asks whether they are connected or how many credits are left, or when a paid tool says it needs a sign-in. The user signs in from Claude Code's `/mcp` screen. Never repeat any part of a key back to the user.
 
